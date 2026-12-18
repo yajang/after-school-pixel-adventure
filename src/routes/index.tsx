@@ -1,23 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
+import SchoolEscape from "@/game/SchoolEscape";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({ meta: [
+    { title: "학교 대탈출" },
+    { name: "description", content: "교실에서 옥상까지, 교복 입은 학생과 함께하는 귀여운 픽셀 플랫포머 게임." },
+    { property: "og:title", content: "학교 대탈출" },
+    { property: "og:description", content: "교실에서 옥상까지, 세 스테이지를 통과하는 픽셀 모험 게임." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+  ] }),
+  component: SchoolEscape,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}

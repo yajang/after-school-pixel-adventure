@@ -1,0 +1,61 @@
+{
+  "source": "ReplitExport-26-102201.tar.gz",
+  "capabilities": [
+    {
+      "capability": "game code and school artwork",
+      "source": "artifacts/pixel-platformer/src",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "three stages, physics, restart, sound",
+      "source": "src/App.tsx and src/game",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema and records",
+      "source": "lib/db/src/schema/index.ts exports no tables; game has no persistence calls",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities and authorization",
+      "source": "Game App has no auth or private data",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "file bytes and external providers",
+      "source": "Artwork drawn with Canvas; effects synthesized with Web Audio",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "public endpoints",
+      "source": "api-server/src/routes health router",
+      "outcome": "preserve /api/healthz",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "callbacks webhooks schedules secrets cutover",
+      "source": "Game has no such call sites",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "verification",
+      "source": "engine.test.ts and running app",
+      "outcome": "verify",
+      "status": "verified",
+      "next_action": null
+    }
+  ]
+}

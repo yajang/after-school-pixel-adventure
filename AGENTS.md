@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Keep the imported browser game in `src/game` and render it at `/` with TanStack Start; preserve source physics, maps, artwork and audio to retain the original experience.
+- The game has no accounts or persisted records; do not introduce a data service without a new requirement.
+- Preserve `/api/healthz` and expose a public read-only health equivalent at `/api/public/healthz` for external availability checks.
